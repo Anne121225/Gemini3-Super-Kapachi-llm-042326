@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Knowledge Agent v6",
+  "description": "An AI-powered knowledge management agent that converts diverse document formats (PDF, EPUB, DOCX, Facebook JSON) into Obsidian-ready Markdown, generates massive 4000-word comprehensive summaries, and offers advanced AI magic features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
